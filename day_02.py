@@ -12,8 +12,12 @@ with open("input/i_d2.txt") as f:
     for line in f:
         for el in line.strip():
             instructions.append(el)
+    # part 2 : 6:13PM. Finished 6:19
+    #To rearrange, its basically just sort the waypoints by their keys in reverse
+    instructions = sorted(instructions, key  = lambda i :6 if (waypoints[i]==0)else  waypoints[i] , reverse=True)
+    print(instructions)
     sum=0
-    instructions = ["r",*instructions] # Used AI. forgot that you start at r 
+    instructions = ["r",*instructions] # Used AI. forgot that you start at r
     for i in range(0,len(instructions)-1):
         sum+= dist(waypoints[instructions[i]],waypoints[instructions[i+1]])
         print(sum)
