@@ -1,4 +1,4 @@
-# Advent of Code 2025 Progress
+# Advent of Code 2026 Progress
 
 ## David's Progress
 | Day | Part1 | Part2  |     Time (m)     | Notes                                                                                                                                                                                                                                                                                                           | Status |
